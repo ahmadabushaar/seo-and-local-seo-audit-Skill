@@ -8,6 +8,30 @@ Full SEO for any website: technical audit, keywords, on-page, local SEO, Google 
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in English; the agent answers in your language.
 
+## Features
+
+- Looks outward first: market, competitors and the keywords they win.
+- Crawls and audits the site with a bundled script (titles, meta, headings, links, structured data, performance hints), even for JavaScript sites.
+- Prioritizes fixes by impact and reach instead of a flat checklist.
+- Covers local SEO (Google Business Profile, NAP, local schema) and AI search (GEO/AEO).
+- Can apply the fixes directly in your code, then verify them.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Run a full SEO audit on https://example.com
+
+> Why doesn't my plumbing business show up on Google Maps?
+
+> Add structured data to my service pages
+
+> Make my site easier for ChatGPT and Perplexity to cite
+
+## What you get
+
+An executive summary, a prioritized fix list, and (if you want) the code changes.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -43,6 +67,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+فحص SEO كامل لأي موقع: تقني، كلمات مفتاحية، SEO محلي وGoogle Business Profile، وظهور بمحركات البحث بالذكاء الاصطناعي، مع تطبيق التصليحات.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/seo-and-local-seo-audit-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
